@@ -1,0 +1,17 @@
+[package]
+name = "app-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Native egui interface for AppImage Appstore"
+
+[dependencies]
+app-core = { path = "../app-core" }
+chrono.workspace = true
+eframe.workspace = true
+egui.workspace = true
+image.workspace = true
+
+[lints]
+workspace = true

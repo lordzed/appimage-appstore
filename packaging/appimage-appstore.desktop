@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=AppImage Appstore
+GenericName=AppImage Catalog
+Comment=Browse, submit, install and update community-reviewed Linux AppImages
+Exec=appstore
+Icon=appimage-appstore
+Terminal=false
+Categories=System;PackageManager;Utility;
+Keywords=AppImage;AppStore;Software;Install;Update;
+StartupNotify=true
+StartupWMClass=appimage-appstore
+X-AppImage-Version=0.1.0

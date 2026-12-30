@@ -1,0 +1,6 @@
+/target
+/dist
+*.AppImage
+*.part
+.DS_Store
+Thumbs.db

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>appimage-appstore</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>AppImage Appstore</name>
+  <summary>Browse, submit, install and update community-reviewed Linux AppImages</summary>
+  <description>
+    <p>
+      AppImage Appstore is a native desktop catalog for Linux AppImages. Every app in
+      the catalog has been reviewed by a human before it appears, and every download
+      is validated as an AppImage before it is installed into your user account.
+    </p>
+    <ul>
+      <li>Browse approved apps by category, or discover the newest additions in Spotlight.</li>
+      <li>Open a dedicated page per app with screenshots, description, stars and an install button.</li>
+      <li>Submit GitHub or GitLab repositories for review; metadata is fetched once and kept locally.</li>
+      <li>Check installed apps for updates once a day and apply updates in place.</li>
+      <li>Leave local comments on app pages; data stays on your machine in plain JSON.</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">appimage-appstore.desktop</launchable>
+  <provides>
+    <binary>appstore</binary>
+  </provides>
+  <categories>
+    <category>System</category>
+    <category>PackageManager</category>
+    <category>Utility</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <developer_name>AppImage Appstore contributors</developer_name>
+  <releases>
+    <release version="0.1.0" date="2026-12-30">
+      <description>
+        <p>First release: catalog, app pages, submissions, review queue, install/uninstall/open, daily update checks and local comments.</p>
+      </description>
+    </release>
+  </releases>
+</component>

@@ -1,0 +1,16 @@
+{
+  "github_api_base": "https://api.github.com",
+  "gitlab_api_base": "https://gitlab.com/api/v4",
+  "gitlab_web_base": "https://gitlab.com",
+  "check_updates_on_startup": true,
+  "apps_dir": null,
+  "cache_dir": null,
+  "max_download_mb": 1024,
+  "max_metadata_kb": 2048,
+  "max_image_kb": 8192,
+  "request_timeout_secs": 25,
+  "max_screenshots": 6,
+  "theme": "system",
+  "layout": "grid",
+  "extra_catalog_url": null
+}

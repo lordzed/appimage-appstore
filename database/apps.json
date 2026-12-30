@@ -1,0 +1,496 @@
+[
+  {
+    "id": "lossless-cut",
+    "name": "LosslessCut",
+    "summary": "The swiss army knife of lossless video/audio editing",
+    "description": "## Lossless editing, instantly\nLosslessCut is a fast, cross-platform tool for trimming and cutting video and audio files without re-encoding. Because it works directly on the stream, a two-hour recording can be cut in seconds with zero quality loss.\n\n## Why you'll like it\n- Cut, trim and remove segments from MP4, MOV, MKV, WebM and dozens of other formats\n- Losslessly merge clips, extract audio tracks and remove unwanted subtitles\n- Automatic scene detection, timeline thumbnails and keyboard-first controls\n- Portable single-file AppImage built on FFmpeg\n\nPerfect for cleaning up screen recordings, game captures, camera footage and long podcasts.",
+    "category": "Audio & Video",
+    "icon_url": "https://github.com/mifi.png?size=160",
+    "screenshots": [
+      "https://static.mifi.no/media/InHeghy_4DwVeujK/2000.jpg"
+    ],
+    "homepage": "https://losslesscut.app/",
+    "license": "GPL-2.0",
+    "source": {
+      "provider": "github",
+      "owner": "mifi",
+      "repo": "lossless-cut",
+      "url": "https://github.com/mifi/lossless-cut"
+    },
+    "stars": 47799,
+    "forks": 2519,
+    "topics": [
+      "codec",
+      "cut",
+      "editor",
+      "ffmpeg",
+      "lossless",
+      "losslesscut",
+      "player",
+      "video",
+      "video-editor",
+      "video-files"
+    ],
+    "latest_release": {
+      "version": "v3.70.2",
+      "name": "3.70.2",
+      "url": "https://github.com/mifi/lossless-cut/releases/tag/v3.70.2",
+      "published_at": "2026-10-28T06:48:01Z",
+      "notes": "- (Windows) Fix detecting silent and black scenes, which found nothing in 3.70.0 and 3.70.1 #3174 #3178\n- Fix extracting attachments showing an error even though they were extracted, and a warning about unprocessable streams when exporting files with attachments\n- (Linux) The arm64 build now includes FFmpeg\n- (Linux) Docks show LosslessCut's own icon for the AppImage when its launcher is installed under another name, e.g. by AppImageLauncher #3172\n- Help links open the documentation on losslesscut.app, and the Discord link in the error report dialog now opens Discord\n\nSee [3.70.0](https://github.com/mifi/lossless-cut/releases/tag/v3.70.0) for the full list of changes.",
+      "asset": {
+        "name": "LosslessCut-linux-x86_64.AppImage",
+        "url": "https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-linux-x86_64.AppImage",
+        "size": 221357823
+      }
+    },
+    "approved": true,
+    "added_at": "2026-12-22T17:15:45Z",
+    "metadata_fetched_at": "2026-12-30T17:15:45Z"
+  },
+  {
+    "id": "localsend",
+    "name": "LocalSend",
+    "summary": "An open-source cross-platform alternative to AirDrop",
+    "description": "## Share files across nearby devices\nLocalSend is an open-source, cross-platform alternative to AirDrop. It lets you send files and text to nearby devices over your local network without an internet connection, an account, or a cloud service.\n\n## Why you'll like it\n- Fast local transfers between Linux, Windows, macOS, Android and iOS\n- No account, no tracking and no internet connection required\n- Transfer entire folders, text snippets and clipboard content\n- End-to-end encryption and automatic device discovery on your LAN\n\nEverything runs peer to peer, so your files never leave your home or office network.",
+    "category": "Utilities",
+    "icon_url": "https://github.com/localsend.png?size=160",
+    "screenshots": [
+      "https://localsend.org/img/screenshot-pc.webp",
+      "https://localsend.org/img/screenshot-iphone.webp"
+    ],
+    "homepage": "https://localsend.org",
+    "license": "Apache-2.0",
+    "source": {
+      "provider": "github",
+      "owner": "localsend",
+      "repo": "localsend",
+      "url": "https://github.com/localsend/localsend"
+    },
+    "stars": 107397,
+    "forks": 6337,
+    "topics": [
+      "dart",
+      "file-sharing",
+      "flutter",
+      "flutter-apps"
+    ],
+    "latest_release": {
+      "version": "v1.19.1",
+      "name": "v1.19.1",
+      "url": "https://github.com/localsend/localsend/releases/tag/v1.19.1",
+      "published_at": "2026-12-12T13:22:09Z",
+      "notes": "Contains crucial bug fixes and QoL changes for Android TV.\n\n- feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)\n- feat(android): draw a focus ring around the focused control on TV (@Tienisto)\n- security: verify the saved fingerprint when sending to a favorite device (@Tienisto)\n- security: limit the size of JSON request bodies to prevent memory exhaustion (@Tienisto)\n- perf: stop the rotating logo animation when idle, covered or in background (@juanjomurillo12)\n- fix: show loading indicator while importing a large file selection from \"Send to\" or launch arguments (@zhangkom)\n- fix: keep multicast discovery working on old kernels without `SO_REUSEPORT` (@k6G52m4Dz75W)\n- fix: remove dead Ko-fi donate button (@Bittu-the-coder)\n- fix(cli): remove the file of an upload that did not complete (@imeerkhurram)\n- fix(android): navigation fixes for TV (@Tienisto)\n- fix(linux): drag and drop from Dolphin and other portal-based file managers adds no files (@mehmetbahadirgungor)\n\n[Full Changelog](https://github.com/localsend/localsend/blob/main/app/assets/CHANGELOG.md)",
+      "asset": {
+        "name": "LocalSend-1.19.1-linux-x86-64.AppImage",
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.AppImage",
+        "size": 61809856
+      }
+    },
+    "approved": true,
+    "added_at": "2026-12-23T17:15:45Z",
+    "metadata_fetched_at": "2026-12-30T17:15:45Z"
+  },
+  {
+    "id": "joplin",
+    "name": "Joplin",
+    "summary": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
+    "description": "## Your notes, everywhere\nJoplin is a free, open-source note-taking and to-do application that can handle large numbers of notes organised into notebooks. Notes are written in Markdown and can be searched, tagged and exported at any time.\n\n## Why you'll like it\n- Markdown editor with support for tables, maths, diagrams and drawings\n- End-to-end encrypted synchronisation with Joplin Cloud, Nextcloud, Dropbox and more\n- Import from Evernote, Notion, Markdown files and many other formats\n- Browser extension to save web pages and screenshots\n- Your notes are always stored locally on your machine, in an open format\n\nCapture ideas, clip web pages, create to-do lists and keep everything in sync without locking your data into a proprietary service.",
+    "category": "Office",
+    "icon_url": "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/LinuxIcons/256x256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/home-top-img.png"
+    ],
+    "homepage": "https://joplinapp.org",
+    "license": "AGPL-3.0",
+    "source": {
+      "provider": "github",
+      "owner": "laurent22",
+      "repo": "joplin",
+      "url": "https://github.com/laurent22/joplin"
+    },
+    "stars": 57887,
+    "forks": 6622,
+    "topics": [
+      "android",
+      "dropbox",
+      "electron",
+      "enex-files",
+      "evernote",
+      "javascript",
+      "joplin",
+      "nextcloud",
+      "nodejs",
+      "note-taking",
+      "notesnook",
+      "obsidian",
+      "onedrive",
+      "react-native",
+      "standardnotes",
+      "synchronisation",
+      "web-clipper",
+      "webdav"
+    ],
+    "latest_release": {
+      "version": "v3.7.27",
+      "name": "v3.7.27",
+      "url": "https://github.com/laurent22/joplin/releases/tag/v3.7.27",
+      "published_at": "2026-12-20T20:51:45Z",
+      "notes": "- Fixed: E2EE: Fix \"master key not loaded\" errors for share keys after changing the E2EE password (#17356 by [@personalizedrefrigerator](https://github.com/personalizedrefrigerator))\n- Fixed: Fix \"re-encrypt everything\" creates conflicts for read-only items and can re-show the unencrypted upload banner (#17339 by [@personalizedrefrigerator](https://github.com/personalizedrefrigerator))\n- Fixed: Sync: Fix leaving a share deletes some items for all share members when leaving a share (#17359 by [@personalizedrefrigerator](https://github.com/personalizedrefrigerator))",
+      "asset": {
+        "name": "Joplin-3.7.27.AppImage",
+        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.AppImage",
+        "size": 207403448
+      }
+    },
+    "approved": true,
+    "added_at": "2026-12-24T17:15:45Z",
+    "metadata_fetched_at": "2026-12-30T17:15:45Z"
+  },
+  {
+    "id": "zettlr",
+    "name": "Zettlr",
+    "summary": "Your One-Stop Publication Workbench",
+    "description": "## Your one-stop publication workbench\nZettlr is a Markdown editor designed for researchers, academics, writers and anyone who works with long-form text. It connects notes, references and citations in a clean, distraction-free workspace.\n\n## Why you'll like it\n- Write in Markdown with a live preview, footnotes, tables and maths\n- Manage literature references and insert citations from BibTeX or CSL JSON\n- Organise ideas with a Zettelkasten-style linking workflow\n- Export to PDF, Word, HTML, LaTeX and other formats using Pandoc\n- Global search, tags and a focused writing mode\n\nFrom the first note to the final manuscript, Zettlr keeps your sources, drafts and exports in one place.",
+    "category": "Office",
+    "icon_url": "https://raw.githubusercontent.com/Zettlr/Zettlr/master/resources/icons/png/1024x1024.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Zettlr/Zettlr/develop/resources/screenshots/zettlr_view.png",
+      "https://raw.githubusercontent.com/Zettlr/Zettlr/develop/resources/screenshots/zettlr_view_dark.png"
+    ],
+    "homepage": "https://www.zettlr.com",
+    "license": "GPL-3.0",
+    "source": {
+      "provider": "github",
+      "owner": "Zettlr",
+      "repo": "Zettlr",
+      "url": "https://github.com/Zettlr/Zettlr"
+    },
+    "stars": 14083,
+    "forks": 893,
+    "topics": [
+      "desktop",
+      "docx",
+      "electron",
+      "html",
+      "languages",
+      "libreoffice",
+      "linux",
+      "macos",
+      "markdown",
+      "nodejs",
+      "office",
+      "offline",
+      "pandoc",
+      "pdf",
+      "productivity",
+      "windows",
+      "zettlr"
+    ],
+    "latest_release": {
+      "version": "v4.11.1",
+      "name": "Release v4.11.1",
+      "url": "https://github.com/Zettlr/Zettlr/releases/tag/v4.11.1",
+      "published_at": "2026-12-11T18:06:27Z",
+      "notes": "**Security Update**\n\nThis is a security-critical patch for Zettlr. Updating is recommended for every user as soon as possible. Until you can update, we recommend disabling the iframe renderer in Preferences → Editor → Markdown rendering → Render iframes. Untick the checkbox. You can re-enable it once you have updated Zettlr to version 4.11.1.\n\n> **Do you enjoy Zettlr? Then consider making a donation to help us pay for the development costs. You can donate [monthly on Patreon](https://www.patreon.com/zettlr) or [once via PayPal](https://www.paypal.me/hendrikerz). Additionally, you can directly [sponsor Hendrik Erz on GitHub](https://github.com/sponsors/nathanlesage) or [send a tip on Ko-Fi](https://ko-fi.com/hendrikerz). Thanks for your support!**\n\n# Changelog\n\n## Security Fix: `GHSA-h48v-4cww-f8p8`\n\nThis update fixes a security issue pertaining to iframes. When Zettlr\nprerendered iframes, it did so without putting the contained files into a\nsandbox. A crafted HTML file would therefore gain access to the IPC API and was\nable to access the IPC channels, the configuration, and any other APIs that are\npart of the main window's renderer context.\n\nIn addition, we also went ahead and increased security further by only allowing\nsensible protocols that will actually be able to successfully render a document\nin an iframe (http(s) and file).\n\n**Was I affected?**\n\nThis issue only affects u…",
+      "asset": {
+        "name": "Zettlr-4.11.1-x86_64.AppImage",
+        "url": "https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-x86_64.AppImage",
+        "size": 173072436
+      }
+    },
+    "approved": true,
+    "added_at": "2026-12-25T17:15:45Z",
+    "metadata_fetched_at": "2026-12-30T17:15:45Z"
+  },
+  {
+    "id": "marktext",
+    "name": "MarkText",
+    "summary": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows.",
+    "description": "## A simple and elegant Markdown editor\nMarkText is a focused, WYSIWYG Markdown editor with a clean interface that stays out of your way. It supports CommonMark and GitHub Flavored Markdown while keeping the source readable.\n\n## Why you'll like it\n- Realtime preview with inline Markdown formatting\n- Tables, diagrams, flowcharts, maths and front matter\n- Multiple themes and distraction-free, typewriter and focus modes\n- Export to HTML and PDF\n- Find and replace, spell checking and automatic list continuation\n\nWhether you are drafting documentation, a blog post or personal notes, MarkText makes Markdown feel effortless.",
+    "category": "Office",
+    "icon_url": "https://raw.githubusercontent.com/marktext/marktext/develop/docs/assets/logo-small.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/marktext/marktext/develop/docs/assets/marktext.png"
+    ],
+    "homepage": "https://www.marktext.me",
+    "license": "MIT",
+    "source": {
+      "provider": "github",
+      "owner": "marktext",
+      "repo": "marktext",
+      "url": "https://github.com/marktext/marktext"
+    },
+    "stars": 65468,
+    "forks": 4873,
+    "topics": [
+      "editor",
+      "electron",
+      "focus-mode",
+      "latex",
+      "linux",
+      "mac",
+      "macos",
+      "markdown",
+      "marktext",
+      "source-code",
+      "typewriter-mode",
+      "windows"
+    ],
+    "latest_release": {
+      "version": "v0.24.0",
+      "name": "v0.24.0",
+      "url": "https://github.com/marktext/marktext/releases/tag/v0.24.0",
+      "published_at": "2026-12-01T18:08:25Z",
+      "notes": "## Highlights in 0.24.0\n\n### Features\n\n- Open multiple folders in one window, search across them, and drag files and folders within each sidebar root (#5835, #5836, #5837, #5838, #5945).\n- Restore windows, workspaces, document views, and unsaved edits with configurable startup behavior (#5916, #5917, #5918, #5920, #5922).\n- Search preferences and shortcuts together, identify conflicting shortcuts, preview light and dark themes, and choose font fallbacks (#5927–#5935, #5944).\n- Find recent files in Quick Open, reorder opened files, and collapse or expand the outline (#5864, #5940, #5867).\n- Drag selected text, indent selected lines, copy blocks as Markdown, HTML, or rich text, and optionally use Pandoc-style ordered-list markers (#5947, #5905, #5958, #5754).\n- Find text in Reading Mode and reveal matching Markdown syntax in editing mode (#6119, #6123).\n- Choose Mermaid themes and configure native smooth scrolling (#5862, #6036).\n- Added Italian and Polish localization and expanded translations across existing languages (#5538, #6059, #6111, #6120).\n\n### Fixes\n\n- Preserve later edits when a file watcher repeats an earlier auto-save, and prevent lossy saves when a legacy encoding cannot represent the document (#5902, #5904).\n- Improved Markdown round trips for links, images, escapes, emphasis, and heading styles. Added CJK emphasis compatibility for editing and HTML export (#5878,…",
+      "asset": {
+        "name": "marktext-linux-0.24.0.AppImage",
+        "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.AppImage",
+        "size": 177672554
+      }
+    },
+    "approved": true,
+    "added_at": "2026-12-26T17:15:45Z",
+    "metadata_fetched_at": "2026-12-30T17:15:45Z"
+  },
+  {
+    "id": "super-productivity",
+    "name": "Super Productivity",
+    "summary": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
+    "description": "## Plan, focus and get things done\nSuper Productivity is a to-do list, time tracker and daily planner in one private, offline-first app. It helps you decide what to work on, stay focused and understand where your time goes.\n\n## Why you'll like it\n- Tasks, sub-tasks, projects, tags and a drag-and-drop daily schedule\n- Built-in Pomodoro timer and break reminders\n- Time tracking with daily and weekly reports\n- Integrations with Jira, GitHub, GitLab, Trello and more\n- Local-first storage with optional sync and no account required\n\nUse it as a personal task manager, a workday companion, or both, with your data staying on your own machine.",
+    "category": "Office",
+    "icon_url": "https://github.com/super-productivity.png?size=160",
+    "screenshots": [
+      "https://raw.githubusercontent.com/super-productivity/super-productivity/master/docs/screens/banner.png"
+    ],
+    "homepage": "http://super-productivity.com?ref=github",
+    "license": "MIT",
+    "source": {
+      "provider": "github",
+      "owner": "super-productivity",
+      "repo": "super-productivity",
+      "url": "https://github.com/super-productivity/super-productivity"
+    },
+    "stars": 25042,
+    "forks": 2534,
+    "topics": [
+      "android",
+      "flowmodoro",
+      "flowtime",
+      "habit-tracker",
+      "ios",
+      "issue-tracker",
+      "linux",
+      "local-first",
+      "macos",
+      "open-source",
+      "pomodoro",
+      "pomodoro-timer",
+      "privacy",
+      "productivity",
+      "task-manager",
+      "time-tracker",
+      "time-tracking",
+      "to-do-list",
+      "todo",
+      "windows"
+    ],
+    "latest_release": {
+      "version": "v20.4.0",
+      "name": "v20.4.0",
+      "url": "https://github.com/super-productivity/super-productivity/releases/tag/v20.4.0",
+      "published_at": "2026-12-18T18:39:45Z",
+      "notes": "For all current downloads, package links, and platform-specific notes: [see the docs](https://super-productivity.com/docs/how-to/downloads-and-install/).\n\n## Super Productivity 20.4.0\n\n### Tasks and time tracking\n\n- Pause recurring tasks until a date you choose. Recurring tasks also have their own context menu. (#12394, #12566)\n- Search opens in a panel over your current view. (#12393)\n- Task details now show the parent task directly below the title.\n- Track streaks for habits you want to avoid. (#12078)\n- The app asks before you take over a timer running on another device. (#12323)\n- History now uses a single column. Your daily summary links to the week in History. (#12463, #12458)\n\n### Mobile\n\n- On Android, alarm-style reminders keep ringing until you respond. The widget can show overdue tasks or tasks with a specific tag. (#12547, #12443)\n- On iOS, tap the status bar to scroll to the top. The widget and launch screen now support dark mode. (#12345)\n- On phones, Search, Help and Settings stay pinned in the navigation drawer. (#12456)\n\n### Languages and integrations\n\n- Use Super Productivity in Hebrew with a right-to-left layout. (#11087)\n- Microsoft To Do imports now include upcoming reminders. GitLab issue descriptions appear in task notes. (#12386, #12397)\n- Find Daily Report and Vikunja in the community plugin catalog. (#12331, #10583)\n\n### Self-hosting\n\n- Set up SuperSync…",
+      "asset": {
+        "name": "superProductivity-x86_64.AppImage",
+        "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-x86_64.AppImage",
+        "size": 142575030
+      }
+    },
+    "approved": true,
+    "added_at": "2026-12-27T17:15:45Z",
+    "metadata_fetched_at": "2026-12-30T17:15:45Z"
+  },
+  {
+    "id": "logseq",
+    "name": "Logseq",
+    "summary": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
+    "description": "## A privacy-first knowledge base\nLogseq is a local-first, open-source platform for note-taking, knowledge management and collaboration. Write in blocks, link ideas together and turn scattered notes into a connected second brain.\n\n## Why you'll like it\n- Outliner and whiteboard tools in one workspace\n- Bi-directional links, block references and queries\n- Daily journals, tasks, flashcards and PDF annotation\n- Markdown and Org-mode files stored locally on your device\n- Plugins and themes built by a large open-source community\n\nYour notes stay on your computer in open, plain-text files that you can read, back up and sync however you like.",
+    "category": "Office",
+    "icon_url": "https://github.com/logseq.png?size=160",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/25513724/220608753-f33db466-af72-4611-b603-411440c15ed0.png"
+    ],
+    "homepage": "https://logseq.com",
+    "license": "AGPL-3.0",
+    "source": {
+      "provider": "github",
+      "owner": "logseq",
+      "repo": "logseq",
+      "url": "https://github.com/logseq/logseq"
+    },
+    "stars": 46105,
+    "forks": 2942,
+    "topics": [
+      "clojure",
+      "git",
+      "graph",
+      "knowledge-base",
+      "knowledge-graph",
+      "local-first",
+      "markdown",
+      "note-taking",
+      "ocaml",
+      "org-mode",
+      "pkm"
+    ],
+    "latest_release": {
+      "version": "2.0.4",
+      "name": "Desktop APP 2.0.4 (Beta Testing)",
+      "url": "https://github.com/logseq/logseq/releases/tag/2.0.4",
+      "published_at": "2026-12-04T15:04:03Z",
+      "notes": "Logseq 2.0.4 Beta speeds up large DB graph downloads and lets self-hosted graph owners create access tokens for the Logseq REST API.\n\n## Features\n\n- **Create access tokens for self-hosted graphs.** Graph owners can create, list, and revoke graph-scoped personal access tokens in Settings.\n\n## Enhancements\n\n- **Open downloaded graphs sooner.** Logseq opens the graph while up to four attachments download at a time in the background. It rebuilds the search index after switching. Temporary download graphs stay out of the graph switcher. If you switch away, Logseq fetches any remaining attachments when you reopen the graph.\n- **Reuse the password for encrypted graphs.** Electron saves the password in its Keychain entry and reuses it for other downloads on the same account. Press Enter or click Submit to unlock a graph.\n- **Fill gaps in Japanese translations.** More editor, graph, and publishing controls are now available in Japanese.\n\n## Fixes\n\n- **Preserve block structure during sync.** Keep child blocks moved by a merge and retain the graph snapshots needed for incremental checksum validation.\n- **Apply the preferred date format to all journal headings.** Changing the date format updates existing journal headings and preserves journal links.\n- **Open pages that contain Markdown links to `#`.** Bare-anchor links now keep their labels and no longer crash the page.\n- **Fix responsive…",
+      "asset": {
+        "name": "Logseq-linux-x86_64-2.0.4.AppImage",
+        "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-x86_64-2.0.4.AppImage",
+        "size": 182306797
+      }
+    },
+    "approved": true,
+    "added_at": "2026-12-28T17:15:45Z",
+    "metadata_fetched_at": "2026-12-30T17:15:45Z"
+  },
+  {
+    "id": "upscayl",
+    "name": "Upscayl",
+    "summary": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
+    "description": "## Upscale images with AI\nUpscayl is a free and open-source AI image upscaler. It uses real-time AI models to enlarge low-resolution images while recovering detail, edges and texture.\n\n## Why you'll like it\n- Multiple upscaling models for photos, digital art and illustrations\n- Batch upscale an entire folder of images\n- GPU acceleration with automatic device selection\n- Built-in image comparison and output size controls\n- Fully offline once the models are installed\n\nGive old photos, wallpapers, game textures or design mockups a new lease of life without uploading anything to a cloud service.",
+    "category": "Graphics",
+    "icon_url": "https://github.com/upscayl.png?size=160",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/25067102/209297095-a3db856f-b760-40bb-a68e-f3a3086e18c7.png",
+      "https://user-images.githubusercontent.com/25067102/191269445-87050a77-c304-4284-9ea0-699721309c59.png"
+    ],
+    "homepage": "https://upscayl.org",
+    "license": "AGPL-3.0",
+    "source": {
+      "provider": "github",
+      "owner": "upscayl",
+      "repo": "upscayl",
+      "url": "https://github.com/upscayl/upscayl"
+    },
+    "stars": 55287,
+    "forks": 2966,
+    "topics": [
+      "ai",
+      "electron",
+      "esrgan",
+      "gigapixel",
+      "gigapixel-images",
+      "image",
+      "image-upscaling",
+      "topaz",
+      "upscale",
+      "upscalerimage",
+      "upscayl"
+    ],
+    "latest_release": {
+      "version": "v2.15.0",
+      "name": "2.15 New Year Update",
+      "url": "https://github.com/upscayl/upscayl/releases/tag/v2.15.0",
+      "published_at": "2024-12-25T13:44:34Z",
+      "notes": "# 🎉 Upscayl v2.15 New Year Update! 🥳 \n\nI'm a chill kinda guy\n\n> [!IMPORTANT]\n> If you downloaded or updated Upscayl a few hours ago, and the new 'High Fidelity' model is not working, please download v2.15.0 again for your device below. The issue has been fixed and the build has been updated again, sorry for the inconvenience.\n\n## 🚨 What's Changed \n* A new updated interface for the 500th time! 💅🏻\n* Upscayl now supports multiple languages! SAY WHAT!? 🤯\n* Introducing an all new model - High Fidelity! 🎉\n* English, Russian, Japanese, French, Spanish, Portuguese, Vietnamese, Indonesian and Chinese translations have been added 🤗 !\n* Added an all new Lens Viewer! Programming it almost made me insane (NO CLICKBAIT) 🥰\n* You can now paste and upscayl clipboard images! 📋 Thanks to @abhishek-gaonkar 🙏\n* Added a new onboarding dialog that allows you to configure Upscayl before using 👶🏻\n* Upscayl now shows you stats like total images upscaled, average upscayl time, etc. in the right sidebar 😉\n* Refactored the whole codebase for the 1324215041th time 😮‍💨\n* Updated the Right sidebar (More Options) drawer UI because I can 🙃\n* Added TTA Mode, it's too complicated, please brave/google/bing it 😀\n* Added System Info section in Settings Tab and Logs 👌\n* Updated AI models selection with example images and descriptions for people who love things simple 😎\n* Added 256+ character lengt…",
+      "asset": {
+        "name": "upscayl-2.15.0-linux.AppImage",
+        "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-linux.AppImage",
+        "size": 312749864
+      }
+    },
+    "approved": true,
+    "added_at": "2026-12-29T17:15:45Z",
+    "metadata_fetched_at": "2026-12-30T17:15:45Z"
+  },
+  {
+    "id": "zen-browser",
+    "name": "Zen Browser",
+    "summary": "Welcome to a calmer internet",
+    "description": "## A calmer internet\nZen Browser is a privacy-focused browser built on Firefox with a thoughtfully redesigned interface. It keeps the web open and standardised while making everyday browsing feel quieter and more focused.\n\n## Why you'll like it\n- Vertical tabs, tab groups and a collapsible sidebar\n- Split view for working with two pages side by side\n- Zen Mods to rearrange the interface without writing code\n- Firefox extension compatibility and strong tracker protection\n- Regular updates and a community-driven roadmap\n\nZen is designed for people who spend a lot of time in a browser and want it to feel fast, organised and truly theirs.",
+    "category": "Internet",
+    "icon_url": "https://github.com/zen-browser.png?size=160",
+    "screenshots": [],
+    "homepage": "https://zen-browser.app",
+    "license": "MPL-2.0",
+    "source": {
+      "provider": "github",
+      "owner": "zen-browser",
+      "repo": "desktop",
+      "url": "https://github.com/zen-browser/desktop"
+    },
+    "stars": 46673,
+    "forks": 2174,
+    "topics": [
+      "firefox",
+      "firefox-based",
+      "firefox-browser",
+      "zen-browser"
+    ],
+    "latest_release": {
+      "version": "1.28b",
+      "name": "Release build - 1.28b (2026-12-22)",
+      "url": "https://github.com/zen-browser/desktop/releases/tag/1.28b",
+      "published_at": "2026-12-23T22:45:41Z",
+      "notes": "# Zen Stable Release\nThis release marks a huge milestone for Zen. DRM-protected content now works! So you can watch your favorite streaming services right in Zen.\n\nMaking this happen takes time and resources, and Zen is built by a small team. If you enjoy Zen, please consider <a href=\"https://zen-browser.app/donate\" class=\"zen-link\">supporting us with a donation</a>. Thank you!\n\n## Security\n\n## New Features\n- Updated to Firefox 162.0.2\n- Boosts can now run your own JavaScript! Switch to the new JS tab in the Boosts editor to add scripts next to your CSS, then refresh the page to run them. For your security, Boosts with JavaScript can't be shared, imported or exported.\n\n## Fixes\n- Fixed DRM-protected content, such as videos or songs on some streaming services, not playing. ([#17511](https://github.com/zen-browser/desktop/issues/17511))\n- Fixed Ctrl+L (Cmd+L on macOS) followed by Enter opening a top site instead of reloading the current page. ([#17495](https://github.com/zen-browser/desktop/issues/17495))\n- Selecting part of the address in the developer toolbar now opens the address bar with the same part selected. ([#17489](https://github.com/zen-browser/desktop/issues/17489))\n- Improved startup and address bar performance and memory usage when having many tabs open.\n- Fixed right-to-left text, such as Hebrew and Arabic, appearing with its letters reversed on sites like X and Yo…",
+      "asset": {
+        "name": "zen-x86_64.AppImage",
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen-x86_64.AppImage",
+        "size": 151627904
+      }
+    },
+    "approved": true,
+    "added_at": "2026-12-30T17:15:45Z",
+    "metadata_fetched_at": "2026-12-30T17:15:45Z"
+  },
+  {
+    "id": "mission-center",
+    "name": "Mission Center",
+    "summary": "Monitor CPU, memory, disk, network and GPU usage in one native view.",
+    "description": "## See what your computer is doing\nMission Center is a modern system monitor for Linux. It gives you a clear, live picture of CPU, memory, disk, network, GPU and battery activity in a native GTK4 interface.\n\n## Why you'll like it\n- Per-core CPU graphs plus overall usage, processes, threads and uptime\n- Memory and swap breakdown, disk throughput and per-partition usage\n- Network speed, interface details and per-process network monitoring\n- GPU usage, video encoder and decoder load, memory and power consumption\n- Battery charge, fan speeds and systemd or OpenRC service control\n- Compact summary view for a quick glance from the desktop\n\nEverything is displayed in smooth, hardware-accelerated graphs, making it easy to spot bottlenecks while gaming, compiling or just browsing.",
+    "category": "System",
+    "icon_url": "https://gitlab.com/uploads/-/system/project/avatar/44426042/io.missioncenter.MissionCenter.png?v=1798636091",
+    "screenshots": [
+      "https://gitlab.com/mission-center-devs/mission-center/-/raw/main/screenshots/0001-cpu.png",
+      "https://gitlab.com/mission-center-devs/mission-center/-/raw/main/screenshots/0002-memory.png",
+      "https://gitlab.com/mission-center-devs/mission-center/-/raw/main/screenshots/0006-gpu.png",
+      "https://gitlab.com/mission-center-devs/mission-center/-/raw/main/screenshots/0011-battery.png"
+    ],
+    "homepage": "https://missioncenter.io/",
+    "license": null,
+    "source": {
+      "provider": "gitlab",
+      "owner": "mission-center-devs",
+      "repo": "mission-center",
+      "url": "https://gitlab.com/mission-center-devs/mission-center"
+    },
+    "stars": 681,
+    "forks": 165,
+    "topics": [
+      "system-monitor",
+      "gtk4",
+      "linux"
+    ],
+    "latest_release": {
+      "version": "v1.2.0",
+      "name": "1.2.0",
+      "url": "https://gitlab.com/mission-center-devs/mission-center/-/releases/v1.2.0",
+      "published_at": "2026-07-26T04:43:25Z",
+      "notes": "This release brings a long-requested Battery page, a big overhaul of the graphing backend, per-partition disk usage, and much smarter app detection, alongside a healthy pile of quality-of-life features and bug fixes.\n\nRead the full release notes [here](https://gitlab.com/mission-center-devs/mission-center/-/wikis/Release-Notes/v1.2.0).",
+      "asset": {
+        "name": "AppImage (x86_64)",
+        "url": "https://gitlab.com/mission-center-devs/mission-center/-/jobs/15536631699/artifacts/raw/MissionCenter-1.2.0-x86_64.AppImage",
+        "size": 0
+      }
+    },
+    "approved": true,
+    "added_at": "2026-12-30T15:15:45Z",
+    "metadata_fetched_at": "2026-12-30T17:15:45Z"
+  }
+]
