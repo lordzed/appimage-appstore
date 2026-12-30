@@ -31,7 +31,7 @@ pub fn launch_appimage(path: &Path) -> Result<()> {
             .stderr(Stdio::null())
             .spawn()
         {
-            Ok(_) => return Ok(()),
+            Ok(_) => Ok(()),
             Err(direct_error) => {
                 open::that_detached(path).map_err(|source| AppError::Launch {
                     path: path.to_path_buf(),
@@ -40,7 +40,7 @@ pub fn launch_appimage(path: &Path) -> Result<()> {
                         format!("{direct_error}; desktop opener: {source}"),
                     ),
                 })?;
-                return Ok(());
+                Ok(())
             }
         }
     }
