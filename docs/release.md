@@ -77,6 +77,13 @@ Windows, macOS, web and mobile are not launch targets for this version.
   verifies the artifact exists, uploads it as a workflow artifact, and on `v*`
   tags attaches it to the GitHub release.
 
+`.gitlab-ci.yml` mirrors the same pipeline on GitLab (default branch, merge
+requests and `v*` tags): a `check` job runs formatting, clippy and tests, then
+`package_appimage` builds the AppImage and exposes
+`dist/appimage-appstore-*-x86_64.AppImage` (plus a stable
+`dist/appimage-appstore-x86_64.AppImage` copy) as downloadable job artifacts
+for 30 days.
+
 Local Windows development is supported for code/tests (`cargo test` works;
 the app window can be launched on Windows for UI work), but the AppImage itself
 must be produced on Linux (CI or an Ubuntu 22.04 machine).
