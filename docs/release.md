@@ -82,7 +82,11 @@ requests and `v*` tags): a `check` job runs formatting, clippy and tests, then
 `package_appimage` builds the AppImage and exposes
 `dist/appimage-appstore-*-x86_64.AppImage` (plus a stable
 `dist/appimage-appstore-x86_64.AppImage` copy) as downloadable job artifacts
-for 30 days.
+for 30 days. On `v*` tags, `release_appimage` creates a GitLab Release whose
+asset link downloads the built AppImage.
+
+GitLab CI requires shared runners to be enabled for the project
+(**Settings → CI/CD → Runners**).
 
 Local Windows development is supported for code/tests (`cargo test` works;
 the app window can be launched on Windows for UI work), but the AppImage itself

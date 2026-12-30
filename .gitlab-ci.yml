@@ -23,7 +23,7 @@ default:
       - .rustup/toolchains/
   before_script:
     - apt-get update -qq
-    - DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends ca-certificates curl build-essential pkg-config libxkbcommon-dev libwayland-dev libx11-dev libxi-dev libxcursor-dev libxrandr-dev libgl1-mesa-dev libegl1-mesa-dev file desktop-file-utils
+    - DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends ca-certificates curl build-essential pkg-config patchelf libxkbcommon-dev libwayland-dev libx11-dev libxi-dev libxcursor-dev libxrandr-dev libgl1-mesa-dev libegl1-mesa-dev file desktop-file-utils
     - export PATH="$CARGO_HOME/bin:$PATH"
     - if [ ! -x "$CARGO_HOME/bin/rustc" ]; then curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain stable; fi
     - rustc --version && cargo --version
@@ -52,7 +52,7 @@ package_appimage:
     - if: '$CI_COMMIT_TAG =~ /^v/'
     - when: manual
   script:
-    - packaging/build-appimage.sh
+    - bash packaging/build-appimage.sh
     - test -x dist/appimage-appstore-*-x86_64.AppImage
     - cp dist/appimage-appstore-*-x86_64.AppImage dist/appimage-appstore-x86_64.AppImage
     - ls -lh dist/*.AppImage
@@ -61,3 +61,25 @@ package_appimage:
     paths:
       - dist/appimage-appstore-*.AppImage
     expire_in: 30 days
+
+release_appimage:
+  stage: .post
+  image: registry.gitlab.com/gitlab-org/release-cli:latest
+  interruptible: false
+  cache: []
+  before_script: []
+  needs:
+    - job: package_appimage
+      artifacts: false
+  rules:
+    - if: '$CI_COMMIT_TAG =~ /^v/'
+  script:
+    - echo "Creating GitLab release for $CI_COMMIT_TAG"
+  release:
+    tag_name: $CI_COMMIT_TAG
+    name: "AppImage Appstore $CI_COMMIT_TAG"
+    description: "Linux x86_64 AppImage built from $CI_COMMIT_TAG by GitLab CI."
+    assets:
+      links:
+        - name: "appimage-appstore-x86_64.AppImage"
+          url: "${CI_PROJECT_URL}/-/jobs/artifacts/${CI_COMMIT_TAG}/raw/dist/appimage-appstore-x86_64.AppImage?job=package_appimage"
