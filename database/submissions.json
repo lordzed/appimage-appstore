@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "filez-manager",
+    "source_url": "https://github.com/lordzed/filez-manager",
+    "metadata": {
+      "id": "filez-manager",
+      "name": "filez-manager",
+      "summary": "FileZ Manager for Linux: a fast, keyboard-first, native file manager built in Rust",
+      "description": "A fast, keyboard-first, native file manager for Linux, written in Rust.\n\nFileZ Manager is a native implementation rather than a wrapper. It offers\nfive Finder-style views, dual panes, a command palette, plain-English search,\nreal folder sizes, a treemap disk-usage map, a background transfer queue with\nconflicts and pause/resume, safe undo, a Freedesktop trash, Quick Look\npreviews, batch rename, duplicate finding and bundled themes — implemented as\na native GPU-painted desktop app with no GTK/Qt/web runtime.\n\n## Screenshots\n\n## Dual-pane list view\n\n## Icon view\n\n## Transfer queue\n\n## Trash\n\n## Appearance settings\n\n## Highlights\n\n- Five views — Icons, List, Columns, Gallery and Disk Usage (a squarified\ntreemap), one shortcut apart (Ctrl+1 … Ctrl+5). Per-folder view, sort\nand icon-size overrides are remembered.\n- Dual panes & tabs — toggle a second pane (Ctrl+\\), open tabs\n(Ctrl+T), drag files onto a tab or into the other pane to copy them (hold\nShift to move), jump to a location with Ctrl+L, and save whole dual-pane\nsessions as named workspaces. Files dropped from other applications copy\ninto the active pane.\n- Command palette — Ctrl+K fuzzy-searches every command, saved search,\nworkspace and recent folder; arrow keys move, Enter runs.\n- Search that keeps up — a background index of your home folder (and\nremovable volumes), incremental live results, plain-English query rewriting\nand a structured query language (see below). Save searches to the sidebar.\n- Quick Look — Space previews the selected file from anywhere (rendered\nMarkdown, syntax-highlighted code, JSON, CSV tables, images, archive\ncontents and file metadata) without leaving the folder. Arrow keys step\nthrough neighbouring files.\n- File operations you can trust — copy, cut, paste, duplicate and move are\nqueued in the background with progress, per-job pause/resume, cancel and\nconflict handling (replace, keep both, skip). Optional byte verification.\nCompleted copy/move/rename/trash operations are logged so Ctrl+Z can undo\nthem with snapshot-based safety checks.\n- Real trash — Freedesktop.org files/ + info/ .trashinfo trash with\nrestore, purge, select-all, empty and undo. Permanent delete requires\nconfirmation.\n- Folder sizes — shown in List columns and the inspector, computed\nasynchronously and refreshed as the folder changes.\n- Built for people who build things — read-only Git status badges for\nchanged files in repositories, \"Open Terminal Here\" with detection of common\nLinux terminals (respects $TERMINAL), \"Open in Editor\" ($VISUAL/$EDITOR,\nfalling back to the desktop opener) and an inspector with metadata and\navailable project scripts.\n- Disk-usage and cleanup tools — the treemap view zooms into folders, and\nDuplicate Finder scans by size then content hash, showing reclaimable space\nso you can move selected copies to Trash.\n- Archives - browse ZIP, tar and tar.gz contents, preview entries, extract\nsafely (traversal-proof, never recreates symlinks), and compress to ZIP.\nEnter or double-click on a supported archive opens the built-in browser;\nEnter again extracts it into the current folder. \"Open\" in the context\nmenu still hands the file to the desktop's default application.\n- Batch rename - find/replace (plain or regex), case conversion,\nprefix/suffix and numbering with a live conflict-checked preview. The Find\nfield is focused on open, Tab moves between fields and Enter applies\nwhen every row is ready.\n- Themes — 17 bundled themes from the original project plus a System\ntheme that follows dark/light appearance. Drop custom theme JSON files in\nthe config themes/ folder and reload them in Settings.\n- Keyboard first — type-to-select in any folder, multi-select with\nCtrl/Shift, full menu/context-menu parity, and an F1 shortcut reference.\n\n## Prebuilt packages\n\nTagged releases are published on the\nGitLab releases page and\nthe GitHub releases page.\nThe pipelines in .gitlab-ci.yml and .github/workflows/release.yml build a\nsingle Linux x86_64 AppImage on hosted Linux runners:\n\n- Linux x86_64 AppImage: filez.v-linux-x86_64.AppImage — run\nchmod +x filez.v*-linux-x86_64.AppImage, then launch it from an X11 or\nWayland desktop with OpenGL. It is built on Debian Bookworm, so it needs\nglibc 2.36 or newer on the target system.\n\nPushing a version tag (for example git tag v0.1.12 && git push origin v0.1.12)\nruns the Linux AppImage builds and creates the releases automatically; branch\npushes do not start a release pipeline.\n\n## Building\n\nRequirements: a stable Rust toolchain (edition 2021; tested with Rust 1.100)\nand a C linker. On Debian/Ubuntu:\n\nBuild and run from source:\n\nRelease binary: target/release/filez-manager.\n\n## Install the desktop launcher\n\nThe script checks for Cargo, builds the release binary and uses install -D\nto copy it to $PREFIX/bin, the desktop entry to\n$PREFIX/share/applications (registered for folders via inode/directory),\nthe AppStream metadata to $PREFIX/share/metainfo, and the PNG icon set (16×16 through 1024×1024) to\n$PREFIX/share/icons/hicolor/x/apps. It then refreshes the\ndesktop/icon caches when those tools exist. DESTDIR is supported for\ndistribution packaging (for example DESTDIR=/tmp/stage PREFIX=/usr sh\npackaging/install.sh).\n\n## Command line\n\nExamples:\n\n--print (or running -s without a display server) uses the terminal search\nmode: it builds the index if needed, runs the query and prints a table of\nresults. The index is cached at $XDG_CACHE_HOME/filez-manager/index.json.gz.\nClosing the pipe early (for example filez-manager --list-themes | head) ends\nthe command quietly with exit status 0.\n\n## Search syntax\n\nTerms are whitespace separated; quotes and backslashes work.\n\nExample · Meaning\ninvoice report · name contains all terms\n-draft · name must not contain the term\next:pdf,png · extension filter\nkind:image,pdf · kind filter (folder, document, pdf, text, image, video, audio, archive, code, spreadsheet, presentation, book, font, executable, data, other)\nsize:>10mb, size:1mb..1gb, size:<=500kb · size range\nmodified:t…",
+      "category": "Utilities",
+      "icon_url": "https://raw.githubusercontent.com/lordzed/filez-manager/main/packaging/hicolor/16x16/apps/filez-manager.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/lordzed/filez-manager/main/assets/screenshots/dual-pane-list.png",
+        "https://raw.githubusercontent.com/lordzed/filez-manager/main/assets/screenshots/transfer-queue.png",
+        "https://raw.githubusercontent.com/lordzed/filez-manager/main/assets/screenshots/trash.png",
+        "https://raw.githubusercontent.com/lordzed/filez-manager/main/assets/screenshots/settings.png"
+      ],
+      "homepage": null,
+      "license": "MIT",
+      "source": {
+        "provider": "github",
+        "owner": "lordzed",
+        "repo": "filez-manager",
+        "url": "https://github.com/lordzed/filez-manager"
+      },
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "appimage",
+        "desktop-app",
+        "eframe",
+        "egui",
+        "file-manager",
+        "filez-manager",
+        "linux",
+        "rust"
+      ],
+      "latest_release": {
+        "version": "v0.1.12",
+        "name": "FileZ Manager v0.1.12",
+        "url": "https://github.com/lordzed/filez-manager/releases/tag/v0.1.12",
+        "published_at": "2026-12-30T00:43:34Z",
+        "notes": "FileZ Manager v0.1.12 Linux x86_64 AppImage.\n\nDownload, make it executable with chmod +x, then start it from a desktop session with OpenGL on X11 or Wayland. It was built on Debian Bookworm and needs glibc 2.36 or newer.",
+        "asset": {
+          "name": "filez.v0.1.12-linux-x86_64.AppImage",
+          "url": "https://github.com/lordzed/filez-manager/releases/download/v0.1.12/filez.v0.1.12-linux-x86_64.AppImage",
+          "size": 9501176
+        }
+      },
+      "approved": false,
+      "added_at": "2026-12-31T11:48:11Z",
+      "metadata_fetched_at": "2026-12-31T11:48:11Z"
+    },
+    "notes": "",
+    "submitted_at": "2026-12-31T11:48:11Z",
+    "status": "pending",
+    "reviewed_at": null,
+    "review_note": null,
+    "submitted_by": "lordzed",
+    "reviewed_by": null
+  }
+]
