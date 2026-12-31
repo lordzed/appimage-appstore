@@ -5,7 +5,7 @@
     "summary": "The swiss army knife of lossless video/audio editing",
     "description": "## Lossless editing, instantly\nLosslessCut is a fast, cross-platform tool for trimming and cutting video and audio files without re-encoding. Because it works directly on the stream, a two-hour recording can be cut in seconds with zero quality loss.\n\n## Why you'll like it\n- Cut, trim and remove segments from MP4, MOV, MKV, WebM and dozens of other formats\n- Losslessly merge clips, extract audio tracks and remove unwanted subtitles\n- Automatic scene detection, timeline thumbnails and keyboard-first controls\n- Portable single-file AppImage built on FFmpeg\n\nPerfect for cleaning up screen recordings, game captures, camera footage and long podcasts.",
     "category": "Audio & Video",
-    "icon_url": "https://github.com/mifi.png?size=160",
+    "icon_url": "https://raw.githubusercontent.com/mifi/lossless-cut/master/website/public/apple-touch-icon.png",
     "screenshots": [
       "https://static.mifi.no/media/InHeghy_4DwVeujK/2000.jpg"
     ],
@@ -53,7 +53,7 @@
     "summary": "An open-source cross-platform alternative to AirDrop",
     "description": "## Share files across nearby devices\nLocalSend is an open-source, cross-platform alternative to AirDrop. It lets you send files and text to nearby devices over your local network without an internet connection, an account, or a cloud service.\n\n## Why you'll like it\n- Fast local transfers between Linux, Windows, macOS, Android and iOS\n- No account, no tracking and no internet connection required\n- Transfer entire folders, text snippets and clipboard content\n- End-to-end encryption and automatic device discovery on your LAN\n\nEverything runs peer to peer, so your files never leave your home or office network.",
     "category": "Utilities",
-    "icon_url": "https://github.com/localsend.png?size=160",
+    "icon_url": "https://raw.githubusercontent.com/localsend/localsend/main/app/assets/img/logo-512.png",
     "screenshots": [
       "https://localsend.org/img/screenshot-pc.webp",
       "https://localsend.org/img/screenshot-iphone.webp"
@@ -258,7 +258,7 @@
     "summary": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
     "description": "## Plan, focus and get things done\nSuper Productivity is a to-do list, time tracker and daily planner in one private, offline-first app. It helps you decide what to work on, stay focused and understand where your time goes.\n\n## Why you'll like it\n- Tasks, sub-tasks, projects, tags and a drag-and-drop daily schedule\n- Built-in Pomodoro timer and break reminders\n- Time tracking with daily and weekly reports\n- Integrations with Jira, GitHub, GitLab, Trello and more\n- Local-first storage with optional sync and no account required\n\nUse it as a personal task manager, a workday companion, or both, with your data staying on your own machine.",
     "category": "Office",
-    "icon_url": "https://github.com/super-productivity.png?size=160",
+    "icon_url": "https://raw.githubusercontent.com/super-productivity/super-productivity/master/build/icons/1024x1024.png",
     "screenshots": [
       "https://raw.githubusercontent.com/super-productivity/super-productivity/master/docs/screens/banner.png"
     ],
@@ -316,7 +316,7 @@
     "summary": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
     "description": "## A privacy-first knowledge base\nLogseq is a local-first, open-source platform for note-taking, knowledge management and collaboration. Write in blocks, link ideas together and turn scattered notes into a connected second brain.\n\n## Why you'll like it\n- Outliner and whiteboard tools in one workspace\n- Bi-directional links, block references and queries\n- Daily journals, tasks, flashcards and PDF annotation\n- Markdown and Org-mode files stored locally on your device\n- Plugins and themes built by a large open-source community\n\nYour notes stay on your computer in open, plain-text files that you can read, back up and sync however you like.",
     "category": "Office",
-    "icon_url": "https://github.com/logseq.png?size=160",
+    "icon_url": "https://raw.githubusercontent.com/logseq/logseq/master/resources/icons/logseq.png",
     "screenshots": [
       "https://user-images.githubusercontent.com/25513724/220608753-f33db466-af72-4611-b603-411440c15ed0.png"
     ],
@@ -365,7 +365,7 @@
     "summary": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
     "description": "## Upscale images with AI\nUpscayl is a free and open-source AI image upscaler. It uses real-time AI models to enlarge low-resolution images while recovering detail, edges and texture.\n\n## Why you'll like it\n- Multiple upscaling models for photos, digital art and illustrations\n- Batch upscale an entire folder of images\n- GPU acceleration with automatic device selection\n- Built-in image comparison and output size controls\n- Fully offline once the models are installed\n\nGive old photos, wallpapers, game textures or design mockups a new lease of life without uploading anything to a cloud service.",
     "category": "Graphics",
-    "icon_url": "https://github.com/upscayl.png?size=160",
+    "icon_url": "https://raw.githubusercontent.com/upscayl/upscayl/main/resources/icons/512x512.png",
     "screenshots": [
       "https://user-images.githubusercontent.com/25067102/209297095-a3db856f-b760-40bb-a68e-f3a3086e18c7.png",
       "https://user-images.githubusercontent.com/25067102/191269445-87050a77-c304-4284-9ea0-699721309c59.png"
@@ -415,7 +415,7 @@
     "summary": "Welcome to a calmer internet",
     "description": "## A calmer internet\nZen Browser is a privacy-focused browser built on Firefox with a thoughtfully redesigned interface. It keeps the web open and standardised while making everyday browsing feel quieter and more focused.\n\n## Why you'll like it\n- Vertical tabs, tab groups and a collapsible sidebar\n- Split view for working with two pages side by side\n- Zen Mods to rearrange the interface without writing code\n- Firefox extension compatibility and strong tracker protection\n- Regular updates and a community-driven roadmap\n\nZen is designed for people who spend a lot of time in a browser and want it to feel fast, organised and truly theirs.",
     "category": "Internet",
-    "icon_url": "https://github.com/zen-browser.png?size=160",
+    "icon_url": "https://raw.githubusercontent.com/zen-browser/desktop/dev/configs/branding/release/logo1024.png",
     "screenshots": [],
     "homepage": "https://zen-browser.app",
     "license": "MPL-2.0",
@@ -455,7 +455,7 @@
     "summary": "Monitor CPU, memory, disk, network and GPU usage in one native view.",
     "description": "## See what your computer is doing\nMission Center is a modern system monitor for Linux. It gives you a clear, live picture of CPU, memory, disk, network, GPU and battery activity in a native GTK4 interface.\n\n## Why you'll like it\n- Per-core CPU graphs plus overall usage, processes, threads and uptime\n- Memory and swap breakdown, disk throughput and per-partition usage\n- Network speed, interface details and per-process network monitoring\n- GPU usage, video encoder and decoder load, memory and power consumption\n- Battery charge, fan speeds and systemd or OpenRC service control\n- Compact summary view for a quick glance from the desktop\n\nEverything is displayed in smooth, hardware-accelerated graphs, making it easy to spot bottlenecks while gaming, compiling or just browsing.",
     "category": "System",
-    "icon_url": "https://gitlab.com/uploads/-/system/project/avatar/44426042/io.missioncenter.MissionCenter.png?v=1798636091",
+    "icon_url": "https://gitlab.com/mission-center-devs/mission-center/-/raw/main/data/icons/hicolor/scalable/apps/io.missioncenter.MissionCenter.svg",
     "screenshots": [
       "https://gitlab.com/mission-center-devs/mission-center/-/raw/main/screenshots/0001-cpu.png",
       "https://gitlab.com/mission-center-devs/mission-center/-/raw/main/screenshots/0002-memory.png",
