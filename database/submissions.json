@@ -99,10 +99,10 @@
     },
     "notes": "",
     "submitted_at": "2026-12-31T11:50:22Z",
-    "status": "pending",
-    "reviewed_at": null,
-    "review_note": null,
+    "status": "approved",
+    "reviewed_at": "2026-12-31T11:52:23Z",
+    "review_note": "Approved",
     "submitted_by": "lordzed",
-    "reviewed_by": null
+    "reviewed_by": "lordzed"
   }
 ]
